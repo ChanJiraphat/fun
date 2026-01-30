@@ -79,6 +79,7 @@
             height: 40px;
             border-radius: 50% 50% 50% 0;
             transform-origin: bottom left;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
         }
 
         .petal:nth-child(1) { transform: rotate(0deg) translate(15px, 15px); }
@@ -209,44 +210,44 @@
             }
         }
 
-        /* Specific flower positions and colors */
-        .flower1 { left: 140px; bottom: 150px; animation: bloom 2s ease-out 0.2s forwards, sway 3s ease-in-out 2.2s infinite; }
-        .flower1 .petal { background: linear-gradient(135deg, #ff6b9d 0%, #ff1744 100%); }
+        /* Specific flower positions and colors - aligned with stems */
+        .flower1 { left: 140px; bottom: 200px; animation: bloom 2s ease-out 0.2s forwards, sway 3s ease-in-out 2.2s infinite; transform-origin: bottom center; }
+        .flower1 .petal { background: linear-gradient(135deg, #ff6b9d 0%, #ff1744 100%); box-shadow: inset 0 0 10px rgba(0,0,0,0.1); }
         .flower1 .rose-center { background: #ffd700; }
 
-        .flower2 { left: 200px; bottom: 200px; animation: bloom 2s ease-out 0.5s forwards, sway 3.5s ease-in-out 2.5s infinite; }
-        .flower2 .petal { background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%); }
+        .flower2 { left: 200px; bottom: 250px; animation: bloom 2s ease-out 0.5s forwards, sway 3.5s ease-in-out 2.5s infinite; transform-origin: bottom center; }
+        .flower2 .petal { background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%); box-shadow: inset 0 0 10px rgba(0,0,0,0.1); }
         .flower2 .rose-center { background: #ffec8b; }
 
-        .flower3 { left: 100px; bottom: 100px; animation: bloom 2s ease-out 0.8s forwards, sway 2.8s ease-in-out 2.8s infinite; }
-        .flower3 .petal { background: linear-gradient(135deg, #ffd700 0%, #ffaa00 100%); }
+        .flower3 { left: 75px; bottom: 150px; animation: bloom 2s ease-out 0.8s forwards, sway 2.8s ease-in-out 2.8s infinite; transform-origin: bottom center; }
+        .flower3 .petal { background: linear-gradient(135deg, #ffd700 0%, #ffaa00 100%); box-shadow: inset 0 0 10px rgba(0,0,0,0.05); }
         .flower3 .rose-center { background: #ff8800; }
 
-        .flower4 { left: 260px; bottom: 130px; animation: bloom 2s ease-out 1.1s forwards, sway 3.2s ease-in-out 3.1s infinite; }
-        .flower4 .petal { background: linear-gradient(135deg, #bb86fc 0%, #9c27b0 100%); }
+        .flower4 { left: 260px; bottom: 180px; animation: bloom 2s ease-out 1.1s forwards, sway 3.2s ease-in-out 3.1s infinite; transform-origin: bottom center; }
+        .flower4 .petal { background: linear-gradient(135deg, #bb86fc 0%, #9c27b0 100%); box-shadow: inset 0 0 10px rgba(0,0,0,0.1); }
         .flower4 .rose-center { background: #fff44f; }
 
-        .flower5 { left: 180px; bottom: 80px; animation: bloom 2s ease-out 1.4s forwards, sway 2.5s ease-in-out 3.4s infinite; }
-        .flower5 .petal { background: linear-gradient(135deg, #ffa500 0%, #ff6347 100%); }
+        .flower5 { left: 180px; bottom: 130px; animation: bloom 2s ease-out 1.4s forwards, sway 2.5s ease-in-out 3.4s infinite; transform-origin: bottom center; }
+        .flower5 .petal { background: linear-gradient(135deg, #ffa500 0%, #ff6347 100%); box-shadow: inset 0 0 10px rgba(0,0,0,0.1); }
         .flower5 .rose-center { background: #ffd700; }
 
-        .flower6 { left: 80px; bottom: 160px; animation: bloom 2s ease-out 1.7s forwards, sway 3.3s ease-in-out 3.7s infinite; }
-        .flower6 .petal { background: linear-gradient(135deg, #ffffff 0%, #ffe4e1 100%); }
+        .flower6 { left: 80px; bottom: 210px; animation: bloom 2s ease-out 1.7s forwards, sway 3.3s ease-in-out 3.7s infinite; transform-origin: bottom center; }
+        .flower6 .petal { background: linear-gradient(135deg, #ffffff 0%, #ffe4e1 100%); box-shadow: inset 0 0 10px rgba(0,0,0,0.05); }
         .flower6 .rose-center { background: #ffb6c1; }
 
-        .flower7 { left: 240px; bottom: 90px; animation: bloom 2s ease-out 2s forwards, sway 2.7s ease-in-out 4s infinite; }
-        .flower7 .petal { background: linear-gradient(135deg, #ff1493 0%, #c71585 100%); }
+        .flower7 { left: 240px; bottom: 140px; animation: bloom 2s ease-out 2s forwards, sway 2.7s ease-in-out 4s infinite; transform-origin: bottom center; }
+        .flower7 .petal { background: linear-gradient(135deg, #ff1493 0%, #c71585 100%); box-shadow: inset 0 0 10px rgba(0,0,0,0.1); }
         .flower7 .rose-center { background: #ffd700; }
 
-        .flower8 { left: 160px; bottom: 180px; animation: bloom 2s ease-out 2.3s forwards, sway 3.6s ease-in-out 4.3s infinite; }
-        .flower8 .petal { background: linear-gradient(135deg, #ffeb3b 0%, #ffc107 100%); }
+        .flower8 { left: 160px; bottom: 230px; animation: bloom 2s ease-out 2.3s forwards, sway 3.6s ease-in-out 4.3s infinite; transform-origin: bottom center; }
+        .flower8 .petal { background: linear-gradient(135deg, #ffeb3b 0%, #ffc107 100%); box-shadow: inset 0 0 10px rgba(0,0,0,0.05); }
         .flower8 .rose-center { background: #ff5722; }
 
-        .flower9 { left: 300px; bottom: 170px; animation: bloom 2s ease-out 2.6s forwards, sway 3.1s ease-in-out 4.6s infinite; }
-        .flower9 .petal { background: linear-gradient(135deg, #e1bee7 0%, #ba68c8 100%); }
+        .flower9 { left: 300px; bottom: 220px; animation: bloom 2s ease-out 2.6s forwards, sway 3.1s ease-in-out 4.6s infinite; transform-origin: bottom center; }
+        .flower9 .petal { background: linear-gradient(135deg, #e1bee7 0%, #ba68c8 100%); box-shadow: inset 0 0 10px rgba(0,0,0,0.1); }
         .flower9 .rose-center { background: #ffd700; }
 
-        .flower10 { left: 220px; bottom: 140px; animation: bloom 2s ease-out 2.9s forwards, sway 2.9s ease-in-out 4.9s infinite; }
+        .flower10 { left: 220px; bottom: 190px; animation: bloom 2s ease-out 2.9s forwards, sway 2.9s ease-in-out 4.9s infinite; transform-origin: bottom center; }
         .flower10 .petal { background: linear-gradient(135deg, #ffccbc 0%, #ff7043 100%); }
         .flower10 .rose-center { background: #fff59d; }
 
@@ -613,6 +614,20 @@
         
         let yesBtnScale = 1;
         let noBtnScale = 1;
+        let noClickCount = 0;
+        
+        const noMessages = [
+            'No',
+            'Are you sure?',
+            'Really sure?',
+            'Think about it...',
+            'Don\'t you love me? 🥺',
+            'Please reconsider! 💔',
+            'My heart is breaking... 💔',
+            'Last chance! 😢',
+            'You\'re breaking my heart! 💔',
+            'Fine... 😭'
+        ];
 
         yesBtn.addEventListener('click', function() {
             successMessage.style.display = 'block';
@@ -642,13 +657,20 @@
         });
 
         noBtn.addEventListener('click', function() {
+            noClickCount++;
+            
+            // Change button text progressively
+            if (noClickCount < noMessages.length) {
+                noBtn.textContent = noMessages[noClickCount];
+            }
+            
             // Make Yes button bigger
             yesBtnScale += 0.3;
             yesBtn.style.transform = `scale(${yesBtnScale})`;
             
             // Make No button smaller
-            noBtnScale -= 0.15;
-            if (noBtnScale < 0.3) noBtnScale = 0.3;
+            noBtnScale -= 0.1;
+            if (noBtnScale < 0.2) noBtnScale = 0.2;
             noBtn.style.transform = `scale(${noBtnScale})`;
             
             // Add shake animation to No button
